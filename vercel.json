@@ -4,5 +4,12 @@
       "source": "/(.*)",
       "destination": "/index.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://omar-portfolio-v2.vercel.app/",
+      "statusCode": 301
+    }
   ]
 }
